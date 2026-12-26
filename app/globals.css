@@ -98,3 +98,37 @@ h1,h2,h3,p{ text-wrap:pretty }
 /* Clean uppercase CoopAI wordmark */
 .brand-wordmark{display:inline-block;white-space:nowrap;font-family:Arial,Helvetica,sans-serif;font-size:20px;line-height:1;font-weight:800;letter-spacing:.055em;color:#f8fafc;text-transform:uppercase}
 .brand-wordmark.text-sm{font-size:14px}
+
+/* Subtle futuristic glow for the uppercase CoopAI wordmark */
+.brand-wordmark{
+  position:relative;
+  color:#f8fafc;
+  text-shadow:0 0 10px rgba(103,232,249,.16);
+  transition:color .3s ease,text-shadow .3s ease,filter .3s ease;
+}
+.brand-wordmark::after{
+  content:"";
+  position:absolute;
+  left:0;
+  right:0;
+  bottom:-7px;
+  height:1px;
+  background:linear-gradient(90deg,transparent,rgba(103,232,249,.85),rgba(165,180,252,.55),transparent);
+  transform:scaleX(.35);
+  transform-origin:center;
+  opacity:0;
+  transition:transform .35s ease,opacity .35s ease;
+}
+.brand-wordmark:hover{
+  color:#e8fbff;
+  text-shadow:0 0 8px rgba(103,232,249,.45),0 0 24px rgba(103,232,249,.22);
+  filter:drop-shadow(0 0 8px rgba(103,232,249,.2));
+}
+.brand-wordmark:hover::after{opacity:1;transform:scaleX(1)}
+@media(prefers-reduced-motion:no-preference){
+  .brand-wordmark{animation:brandGlow 5s ease-in-out infinite}
+  @keyframes brandGlow{
+    0%,100%{text-shadow:0 0 7px rgba(103,232,249,.10)}
+    50%{text-shadow:0 0 12px rgba(103,232,249,.25),0 0 25px rgba(103,232,249,.10)}
+  }
+}
