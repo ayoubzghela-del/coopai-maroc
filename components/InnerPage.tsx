@@ -55,5 +55,5 @@ export default function InnerPage({page}:{page:Page}){
   </section>
   <footer className="border-t border-white/[.07]"><div className="container flex flex-col items-center justify-between gap-5 py-8 text-center sm:flex-row"><a href="/" className="text-sm font-extrabold">CoopAI <span className="text-cyan-200">Maroc</span></a><p className="text-xs text-slate-500">© {new Date().getFullYear()} CoopAI Maroc. {t.footer}.</p><div className="flex gap-5 text-xs text-slate-500"><a href="/solutions" className="hover:text-white">{t.nav[0]}</a><a href="/services" className="hover:text-white">{t.nav[1]}</a><a href="/contact" className="hover:text-white">{t.contact}</a></div></div></footer>
   <a href={`https://wa.me/212669511375?text=${encodeURIComponent(locale==="ar"?"مرحباً، أود الاستفسار عن خدماتكم.":locale==="fr"?"Bonjour, je souhaite en savoir plus sur vos services.":"Hello, I would like to know more about your services.")}`} target="_blank" rel="noopener noreferrer" aria-label={t.wa} className="fixed bottom-5 right-5 z-[60] flex items-center gap-2 rounded-full border border-emerald-200/20 bg-[#16a34a] px-4 py-3 text-sm font-bold text-white shadow-xl transition hover:-translate-y-1"><MessageCircle size={19}/><span>{t.wa}</span></a>
- </section></main>;
+ </main>;
 }
