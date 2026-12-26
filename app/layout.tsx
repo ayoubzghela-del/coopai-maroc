@@ -5,15 +5,15 @@ export const metadata: Metadata = {
   metadataBase: new URL("https://coopai-maroc-coopai-maroc.vercel.app"),
   alternates: { canonical: "/" },
   title: {
-    default: "CoopAI Maroc — AI Agents & Business Automation",
-    template: "%s | CoopAI Maroc",
+    default: "CoopAI — AI Agents & Business Automation",
+    template: "%s | CoopAI",
   },
   description:
-    "CoopAI Maroc designs practical AI agents and business automations for WhatsApp, Instagram, Facebook, customer support and sales. Built around your business.",
-  applicationName: "CoopAI Maroc",
+    "CoopAI designs practical AI agents and business automations for WhatsApp, Instagram, Facebook, customer support and sales. Built around your business.",
+  applicationName: "CoopAI",
   category: "technology",
   keywords: [
-    "CoopAI Maroc",
+    "CoopAI",
     "AI agents Morocco",
     "WhatsApp automation",
     "Instagram automation",
@@ -22,16 +22,16 @@ export const metadata: Metadata = {
     "business automation",
   ],
   openGraph: {
-    title: "CoopAI Maroc — Make your business work smarter",
+    title: "CoopAI — Make your business work smarter",
     description:
       "Practical AI agents and business automations that help teams serve customers and streamline daily work.",
-    siteName: "CoopAI Maroc",
+    siteName: "CoopAI",
     locale: "en_US",
     type: "website",
   },
   twitter: {
     card: "summary",
-    title: "CoopAI Maroc — AI Agents & Business Automation",
+    title: "CoopAI — AI Agents & Business Automation",
     description:
       "Practical AI agents and business automations for ambitious businesses.",
   },
