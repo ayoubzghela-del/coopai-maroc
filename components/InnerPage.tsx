@@ -64,7 +64,8 @@ const content = {
 };
 export default function InnerPage({page}:{page:Page}){
  const [locale,setLocale]=useState<Locale>("en"),[mobile,setMobile]=useState(false),[name,setName]=useState(""),[business,setBusiness]=useState(""),[email,setEmail]=useState(""),[service,setService]=useState(""),[details,setDetails]=useState("");
- useEffect(()=>{document.documentElement.lang=locale;},[locale]);
+ useEffect(()=>{try{const saved=window.localStorage.getItem("coopai-locale");if(saved==="en"||saved==="fr"||saved==="ar")setLocale(saved as Locale);}catch{}},[]);
+ useEffect(()=>{document.documentElement.lang=locale;try{window.localStorage.setItem("coopai-locale",locale);}catch{}},[locale]);
  const t=content[locale],rtl=locale==="ar",data=page==="solutions"?t.solutions:page==="services"?t.services:page==="about"?t.about:t.contactPage;
  const serviceNames=services.map(s=>s[locale][0]);
  const msg=()=>[(locale==="ar"?"طلب جديد من موقع CoopAI Maroc":locale==="fr"?"Nouvelle demande depuis le site CoopAI Maroc":"New enquiry from CoopAI Maroc"),"Name: "+name,business?"Business: "+business:"",email?"Email: "+email:"","Service: "+service,"Details: "+details].filter(Boolean).join("\n");
