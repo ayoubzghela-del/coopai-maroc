@@ -65,3 +65,11 @@ header{transition:background .3s ease,border-color .3s ease}
 @keyframes aiShine{0%,35%{left:-35%;opacity:0}55%{opacity:1}100%{left:130%;opacity:0}}
 @media(max-width:700px){.ai-visual{max-width:390px}.ai-core{width:132px;height:132px}.ai-node{padding:8px 9px;gap:6px}.ai-node span{font-size:8px}.ai-visual-caption{font-size:7px;letter-spacing:.1em}}
 @media(prefers-reduced-motion:reduce){.ai-ring-outer,.ai-ring-middle,.ai-ring-inner,.ai-core-shine{animation:none!important}}
+
+
+/* Cinematic 3D transitions between routes */
+.page-transition-perspective{perspective:1400px;perspective-origin:50% 0%;overflow:clip}
+.page-transition-stage{position:relative;min-height:100vh;transform-style:preserve-3d;backface-visibility:hidden;will-change:transform,opacity,filter}
+.page-transition-flare{position:absolute;z-index:80;top:0;left:8%;right:8%;height:2px;pointer-events:none;transform-origin:center;background:linear-gradient(90deg,transparent,rgba(103,232,249,.95),rgba(165,180,252,.75),transparent);box-shadow:0 0 24px rgba(103,232,249,.55),0 0 60px rgba(99,102,241,.25)}
+@media(max-width:700px){.page-transition-perspective{perspective:900px}.page-transition-stage{will-change:opacity,transform}}
+@media(prefers-reduced-motion:reduce){.page-transition-stage{will-change:auto}.page-transition-flare{display:none}}
