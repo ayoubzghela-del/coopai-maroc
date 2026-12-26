@@ -2,6 +2,8 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://coopai-maroc-coopai-maroc.vercel.app"),
+  alternates: { canonical: "/" },
   title: {
     default: "CoopAI Maroc — AI Agents & Business Automation",
     template: "%s | CoopAI Maroc",
@@ -28,7 +30,7 @@ export const metadata: Metadata = {
     type: "website",
   },
   twitter: {
-    card: "summary_large_image",
+    card: "summary",
     title: "CoopAI Maroc — AI Agents & Business Automation",
     description:
       "Practical AI agents and business automations for ambitious businesses.",
