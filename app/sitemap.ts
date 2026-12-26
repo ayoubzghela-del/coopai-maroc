@@ -1,6 +1,6 @@
 import type { MetadataRoute } from "next";
 
-const siteUrl = "https://coopai-maroc-coopai-maroc.vercel.app";
+const siteUrl = "https://coopai-maroc-git-main-coopai-maroc.vercel.app";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   return [
