@@ -1,8 +1,10 @@
 import type { Metadata } from "next";
 import "./globals.css";
 
+const siteUrl = "https://coopai-maroc-git-main-coopai-maroc.vercel.app";
+
 export const metadata: Metadata = {
-  metadataBase: new URL("https://coopai-maroc-git-main-coopai-maroc.vercel.app"),
+  metadataBase: new URL(siteUrl),
   alternates: { canonical: "/" },
   title: {
     default: "CoopAI — AI Agents & Business Automation",
@@ -23,7 +25,7 @@ export const metadata: Metadata = {
   ],
   openGraph: {
     title: "CoopAI — Make your business work smarter",
-    url: site,
+    url: siteUrl,
     description:
       "Practical AI agents and business automations that help teams serve customers and streamline daily work.",
     siteName: "CoopAI",
