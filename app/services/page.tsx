@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import InnerPage from "../../components/InnerPage";
 
 export const metadata: Metadata = {
-  title: "AI Agent & Automation Services | CoopAI Maroc",
+  title: "AI Agent & Automation Services | CoopAI",
   description: "Discover WhatsApp AI agents, social media assistants, AI customer support, sales assistants and business automation services.",
   alternates: { canonical: "/services" },
 };
